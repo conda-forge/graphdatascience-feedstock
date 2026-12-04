@@ -1,5 +1,5 @@
 {% set name = "graphdatascience" %}
-{% set version = "2.1" %}
+{% set version = "2.5" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/graphdatascience-{{ version }}.tar.gz
-  sha256: cde3743357c478d6e562ac7c52d82cd378550b855b41c1f40868060eb4ffaf9e
+  sha256: 4033d9cac344aedd376b3c981b88ccf74f838eae525d71814ff6cc404465dfe8
 
 build:
   noarch: python
